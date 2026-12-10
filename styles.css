@@ -37,6 +37,20 @@
   .profile-summary { gap: 12px; }
   .profile-portrait { width: min(100%, clamp(226px, 63vw, 278px)); }
 }
+@media (max-width: 600px) {
+  .profile-summary {
+    grid-template-columns: minmax(0, 1fr) clamp(108px, 34vw, 160px);
+    align-items: center;
+  }
+  .profile-identity { grid-area: 1 / 1; min-width: 0; }
+  .profile-identity h1 {
+    font-size: clamp(1.5rem, 7.3vw, 2.125rem);
+    white-space: normal;
+  }
+  /* The transparent edge can overlap the text column without covering the text. */
+  .profile-portrait { grid-area: 1 / 2; width: min(188px, 118%); justify-self: end; }
+  .profile-portrait img { transform: none; }
+}
 
 /* Research figures and CV details */
 .hud-figure .zoom { background: #fff; padding: 8px; }
