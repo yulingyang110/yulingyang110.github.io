@@ -8,7 +8,7 @@
   <meta name="description" content="A VR flower-arrangement study testing whether scene-matched scent cues can support memory for objects and their locations in older adults with mild cognitive impairment.">
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="../assets/fonts/libre-baskerville-0.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="../styles.css?v=1639be27db9d">
   <script defer src="../app.js"></script>
 </head>
 <body class="project-detail">
@@ -23,27 +23,29 @@
           <header class="project-heading"><p class="eyebrow">Multisensory interaction</p>
             <h1>Olfactory Cues for Episodic Memory Training in VR</h1></header>
           <section class="case-intro" id="overview" aria-labelledby="overview-title">
-            <h2 id="overview-title">Research overview</h2><p>Can a scent paired with a learning experience help older adults with mild cognitive impairment (MCI) recall it later? Drawing on memory research and a mixed-methods study involving 33 older adults, family members and care staff, I designed a VR flower-arrangement task and a detachable scent module. The design pairs each scene with a matching scent during learning and presents it again during recall. The planned evaluation compares the task with and without scent to test object–location recall and assess how comfortably and independently older adults can use the system.</p>
+            <h2 id="overview-title">Research overview</h2><p>This master&#x27;s research explores how olfactory interaction can support episodic memory training in older adults with mild cognitive impairment (MCI). Drawing on cognitive theories, multisensory interaction research, and a mixed-methods needs assessment involving 33 stakeholders, I designed an olfactory-enhanced VR training system that integrates an interactive flower-arrangement task with a detachable wearable scent-delivery module.</p><p>The project investigates how contextually congruent olfactory cues can be incorporated into memory encoding and retrieval, while addressing the accessibility, comfort, and engagement needs of older adults. It combines cognitive research, user-centred design, and multisensory hardware–software integration.</p>
           </section>
           <div class="project-overview"><dl class="project-facts">
-            <div><dt>Context</dt><dd>Master’s research project</dd></div>
-            <div><dt>My role</dt><dd>Literature review, user research, interaction and experimental design, and wearable device design</dd></div>
+            <div><dt>Context</dt><dd>Master&#x27;s thesis</dd></div>
+            <div><dt>My role</dt><dd>Literature review, user research, interaction design, experimental design, and wearable device design</dd></div>
             <div><dt>Timeline</dt><dd>Dec 2025–present</dd></div>
-            <div><dt>Status</dt><dd>Ongoing · design completed</dd></div></dl>
+            <div><dt>Status</dt><dd>Ongoing · Design completed</dd></div></dl>
             <figure class="project-hero"><button class="zoom" type="button" aria-label="Enlarge project overview"><img src="../assets/cover-vr.webp" alt="Concept rendering of a seated older adult using the proposed VR flower-arrangement interface." width="960" height="600"></button>
               <figcaption>Design visualization; implementation and evaluation are planned.</figcaption></figure></div>
-          <div class="case-layout"><nav class="case-nav" aria-label="In this project"><p>In this project</p><a href="#question">Memory training rationale</a><a href="#needs">Field research</a><a href="#memory-task">Design and evaluation</a></nav>
+          <div class="case-layout"><nav class="case-nav" aria-label="In this project"><p>In this project</p><a href="#question">From episodic memory to multisensory cognitive training</a><a href="#needs">Field research and design requirements</a><a href="#memory-task">Task design and planned evaluation</a></nav>
           <div class="case-body"><section class="case-section" id="question">
-  <h2>Memory training rationale</h2>
+  <h2>From episodic memory to multisensory cognitive training</h2>
   <div class="case-rationale">
     <div>
       <h3>Why focus on MCI?</h3>
-      <p>In older adults with amnestic mild cognitive impairment, episodic memory difficulties can affect everyday activities such as remembering where they left an object. MCI carries a higher risk of dementia, including dementia due to Alzheimer’s disease. This makes it an important stage to study early cognitive interventions that may help slow further decline. I focus on object–location memory, the ability to remember what was present and where it was placed.</p>
-      <p class="note"><a href="https://www.nia.nih.gov/alzheimers/topics/mild-cognitive-impairment">National Institute on Aging</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9543035/">Castegnaro et al., 2022</a></p>
+      <p>Episodic memory impairment is a prominent cognitive difficulty in older adults with amnestic mild cognitive impairment, affecting their ability to remember recent events, objects, and associated contextual information. These difficulties can interfere with everyday activities and independent living.</p>
+      <p>My research focuses on object–location memory, an important component of episodic memory, and explores how interactive technologies can support its encoding and retrieval through structured cognitive training.</p>
+      <p class="note"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3312027/">Albert et al., 2011</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9543035/">Castegnaro et al., 2022</a></p>
     </div>
     <div>
       <h3>Why VR?</h3>
-      <p>VR lets participants practice recalling spatial relationships through a concrete activity. They study a three-dimensional flower arrangement and reconstruct it by selecting and placing flowers. I can adjust the number of flowers and possible positions to vary difficulty, and standardize the visual task and timing when comparing cue conditions. Participants use a single controller while seated, with a fixed viewpoint to reduce navigation demands.</p>
+      <p>VR provides a distinctive medium for cognitive training by combining spatial interaction, contextualised experiences, and controllable sensory environments. It allows abstract memory exercises to be embedded in meaningful activities while supporting systematic manipulation of task difficulty and sensory cues.</p>
+      <p>In this project, VR serves both as an accessible training environment and as a research platform for investigating multisensory contributions to memory performance. The interaction is designed around the cognitive and physical characteristics of older adults, balancing training demands with usability and engagement.</p>
       <figure class="research-figure figure-medium">
         <button class="zoom" type="button" aria-label="Enlarge the proposed training setup"><img src="../assets/vr-assisted-training-scene.webp" alt="Concept rendering of an older adult using a VR headset and one controller while seated next to a staff member." loading="lazy" decoding="async" width="1450" height="817"></button>
         <figcaption>Concept rendering of seated VR training with staff support.</figcaption>
@@ -51,28 +53,31 @@
     </div>
     <div>
       <h3>Why add scent?</h3>
-      <p>Encoding specificity suggests that a cue present during learning can help someone retrieve the memory later. Research on visual–olfactory integration also shows that people detect odors more readily when the accompanying images match them in meaning. In my design, a scent matches the floral theme and returns at recall to bring back the context of the trial. Participants still have to remember the specific flowers and where they were placed.</p>
-      <p>The effect may depend on the memory task. Scent reinstatement helped with delayed story recall in one study, while studies of complex figures and visual VR scenes found no clear memory benefit. This project tests whether the approach helps people recall objects and locations in an interactive task.</p>
+      <p>Olfaction is closely associated with memory and emotion, offering an additional sensory pathway for encoding and retrieving experiences. The encoding specificity principle suggests that reinstating cues associated with an original experience may facilitate subsequent retrieval. Research on visual–olfactory integration further motivates the use of semantically congruent sensory information.</p>
+      <p>However, evidence regarding the benefits of olfactory contextual cues across different memory tasks remains mixed. Their potential application in interactive, spatial memory training warrants further investigation.</p>
+      <p>Rather than using scent solely to enhance immersion, this project incorporates olfactory information as a functional contextual cue within the memory process. By coordinating scent content and delivery timing with different stages of the VR task, I explore whether olfactory cues can support memory retrieval without directly revealing the information to be recalled.</p>
       <p class="note"><a href="https://doi.org/10.1037/h0020071">Tulving and Thomson, 1973</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/12873392/">Gottfried and Dolan, 2003</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9053110/">Sorokowska et al., 2022</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/33868626/">Sabiniewicz et al., 2021</a></p>
     </div>
   </div>
 </section>
 
 <section class="case-section" id="needs">
-  <h2>Field research</h2>
-  <p>I used questionnaires, semi-structured interviews and observations with <strong>18 older adults screened for cognitive difficulties, 10 family members and 5 care staff</strong>. I examined daily memory difficulties and activity preferences, alongside willingness to try VR, scent familiarity and the practical demands of running sessions in community settings.</p>
-  <p>Of the 18 older participants, 15 preferred sessions of 15 minutes or less and 10 wanted to see a demonstration before trying the task. I used these findings to design short sessions that begin with a demonstration and leave time for independent practice. Staff feedback on maintenance informed a module they can remove for cartridge replacement and cleaning.</p>
+  <h2>Field research and design requirements</h2>
+  <p>To understand the practical needs of cognitive training, I conducted a mixed-methods user study involving 18 older adults screened for cognitive difficulties, 10 family members, and 5 care staff. Through questionnaires, semi-structured interviews, and observations, I investigated everyday memory difficulties, activity preferences, technology acceptance, olfactory experiences, and practical training requirements.</p>
+  <p>The findings informed both the design of the training activity and the development of the wearable device. Key design considerations included short training sessions, meaningful and engaging activities, simplified interaction, manageable cognitive demands, wearing comfort, and ease of maintenance.</p>
+  <p>These requirements guided the development of a seated, single-controller VR experience and a modular olfactory interface, balancing cognitive training objectives with the practical needs of older adults and care staff.</p>
   <figure class="figure-medium"><button class="zoom" type="button" aria-label="Enlarge early headset design exploration"><img src="../assets/vr-design-exploration.webp" alt="Early sketches for fitting a detachable scent-delivery module to the headset." loading="lazy" width="1200" height="800"></button><figcaption>Early studies of headset fit and access to the detachable module.</figcaption></figure>
 </section>
 
 <section class="case-section" id="memory-task">
-  <h2>Design and evaluation</h2>
-  <p>Flower arrangement gives participants a reason to remember identities, quantities and spatial relationships within a single activity. Each trial introduces a target arrangement, removes it for a short interval and asks the participant to reconstruct it from memory. I designed three themes with matching visuals and scents for rose, osmanthus and jasmine.</p>
+  <h2>Task design and planned evaluation</h2>
+  <p>I designed a virtual flower-arrangement activity that translates episodic memory training into a familiar and creative experience. Flower arrangement provides a coherent context for remembering object identities, quantities, and spatial relationships, while allowing task complexity to be systematically adjusted.</p>
+  <p>The training follows an encoding–retention–retrieval sequence. Three floral themes—rose, osmanthus, and jasmine—provide semantically congruent visual and olfactory contexts. A corresponding scent is introduced during encoding and reinstated during retrieval, serving as a contextual memory cue rather than a direct indication of the correct arrangement.</p>
   <ol class="training-flow" aria-label="Proposed training sequence">
-    <li><h3>Observe and encode</h3><p>Study the target arrangement.</p><span>Cue introduced</span></li>
-    <li><h3>Retain</h3><p>Hold the arrangement in memory.</p><span>Delivery paused</span></li>
-    <li><h3>Reconstruct</h3><p>Select and place the remembered flowers.</p><span>Same cue reinstated</span></li>
-    <li><h3>Review</h3><p>Compare the reconstruction with the target.</p><span>Delivery paused</span></li>
+    <li><h3>Observe and encode</h3><p>Observe and memorise the target floral composition.</p><span>Olfactory cue presented</span></li>
+    <li><h3>Retain</h3><p>Maintain the encoded information over a short interval.</p><span>Scent delivery paused</span></li>
+    <li><h3>Reconstruct</h3><p>Recall and reconstruct the floral composition by selecting and positioning flowers.</p><span>Olfactory cue reinstated</span></li>
+    <li><h3>Review</h3><p>Compare the reconstructed composition with the target and receive feedback.</p><span>Scent delivery paused</span></li>
   </ol>
   <div class="figure-grid three vr-interface-screens" aria-label="Selected VR training screens">
     <figure>
@@ -91,7 +96,10 @@
 
   <div class="case-subsection" id="wearable">
     <h3>Delivering the cue at the intended stage</h3>
-    <p>I designed a magnetically detachable headset module with three replaceable cartridges, independent micropumps and an outlet near the nose. Each channel can deliver its scent independently, and staff can remove the module to change cartridges or clean it. With the functional prototype, I will measure how quickly scent arrives and clears and check for residual odor before synchronizing delivery with the VR task.</p>
+    <p>To support controlled olfactory interaction in VR, I designed a compact, magnetically detachable scent-delivery module integrated with the headset.</p>
+    <p>The module incorporates three replaceable scent cartridges, independently driven airflow channels, and a near-nose delivery structure. This configuration is designed to enable selective scent presentation and coordination with different stages of the virtual training task.</p>
+    <p>The hardware design also considers wearing comfort, ease of attachment and removal, cartridge replacement, and routine maintenance. Its modular architecture allows the headset to be used independently of the olfactory interface, supporting both conventional and olfactory-enhanced VR experiences.</p>
+    <p>The next stage will involve functional prototyping and characterisation of scent onset, clearance, and residual odour to support controlled temporal delivery.</p>
     <div class="figure-grid">
       <figure><button class="zoom" type="button" aria-label="Enlarge headset and detachable module"><img src="../assets/vr-detachable.webp" alt="VR headset and detachable scent module." loading="lazy" width="1000" height="700"></button><figcaption>Headset and detachable module.</figcaption></figure>
       <figure><button class="zoom" type="button" aria-label="Enlarge the labeled component layout"><img src="../assets/vr-module-components.webp" alt="Exploded scent-module rendering with English labels for the control board, battery, replaceable cartridges, aluminum plate and bottom cover." loading="lazy" width="980" height="876"></button><figcaption>Internal layout of the scent-delivery module.</figcaption></figure>
@@ -99,9 +107,11 @@
   </div>
 
   <div class="case-subsection" id="progress">
-    <h3>Evaluating the cueing design and training task</h3>
-    <p>I plan to compare the task with a scene-matched scent at encoding and recall against the same task with unscented airflow. The two conditions will match visual content, difficulty, audio, airflow and retention intervals, with condition order counterbalanced.</p>
-    <p>The primary measure is the percentage of target flower–location pairs correctly reproduced on the first submission. Completion time, prompts and staff assistance will help show how manageable the task is, alongside workload and usability ratings. The task, interface and module designs are complete. Functional prototyping and evaluation are the next steps.</p>
+    <h3>Testing the effect of scent</h3>
+    <p>The planned evaluation investigates whether contextually congruent olfactory cues presented during encoding and retrieval can improve object–location memory performance compared with an equivalent VR training condition without scent.</p>
+    <p>The study will control visual content, task difficulty, audio, airflow, and retention intervals while counterbalancing condition order. Memory performance will be evaluated primarily through the accuracy of recalled flower–location associations, with completion time, assistance requirements, perceived workload, and usability providing complementary measures.</p>
+    <p>Beyond immediate memory performance, the evaluation will examine whether olfactory-enhanced interaction can be incorporated into an accessible and manageable training experience for older adults.</p>
+    <p>Through this research, I aim to better understand the role of olfactory cues in interactive memory tasks and inform the design of multisensory technologies for cognitive health and healthy ageing.</p>
   </div>
 </section>
 </div></div>
