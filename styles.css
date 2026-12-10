@@ -118,7 +118,7 @@
 /* Project introductions, rationale and research figures */
 .project-heading h1, .case-intro > p { text-wrap: wrap; }
 .case-intro { margin: 0 0 30px; scroll-margin-top: 26px; }
-.case-intro h2 { font: 600 .8125rem/1.55 var(--sans); color: var(--violet); letter-spacing: .02em; }
+.case-intro h2 { font: 600 1.0625rem/1.5 var(--sans); color: var(--violet); letter-spacing: .02em; }
 .case-intro h2 + p { margin-top: 7px; }
 .case-rationale { display: grid; gap: 21px; }
 .case-rationale h3, .case-section > h3 { font-size: 1rem; margin-bottom: 5px; }
@@ -163,8 +163,9 @@
   margin-top: 2px;
   padding-inline: 4.6%;
 }
-.scent-chart { max-width: 620px; margin-inline: auto; }
-.case-section .scent-chart img { max-height: 490px; }
+.scent-chart { width: min(92%, 520px); margin-inline: auto; }
+.case-section .scent-chart img { max-height: 430px; }
+.scent-results .scent-intensity-figure { width: min(92%, 370px); margin-inline: auto; }
 .scent-results .research-figure .zoom { aspect-ratio: 1.56; }
 .research-table {
   width: 100%;

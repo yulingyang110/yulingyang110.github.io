@@ -8,7 +8,7 @@
   <meta name="description" content="A mixed-methods study combining image-based color networks with public judgments of heritage color.">
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="../assets/fonts/libre-baskerville-0.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../styles.css?v=1639be27db9d">
+  <link rel="stylesheet" href="../styles.css?v=19b5714c40dc">
   <script defer src="../app.js"></script>
 </head>
 <body class="project-detail">
@@ -32,7 +32,7 @@
             <div><dt>Status</dt><dd>Two manuscripts under review</dd></div></dl>
             <figure class="project-hero"><button class="zoom color-network-zoom" type="button" aria-label="Enlarge the color network models"><span class="color-network-preview"><img src="../assets/cover-color-networks.webp" alt="Four panels comparing color co-occurrence networks across Beijing Central Axis heritage imagery." width="1002" height="535"><span class="palette-strip-grid"><img src="../assets/color-palette-spatial.webp" alt="Spatial overviews palette" width="1200" height="180"><img src="../assets/color-palette-architecture.webp" alt="Architectural heritage palette" width="1200" height="180"><img src="../assets/color-palette-performance.webp" alt="Performing arts and folk culture palette" width="1200" height="180"><img src="../assets/color-palette-craft.webp" alt="Traditional craftsmanship palette" width="1200" height="180"></span></span></button>
               <figcaption>Color co-occurrence networks and corresponding palettes for the four heritage categories.</figcaption></figure></div>
-          <div class="case-layout"><nav class="case-nav" aria-label="In this project"><p>In this project</p><a href="#question">Heritage color patterns</a><a href="#workflow">Color extraction and networks</a><a href="#output">Color and public perception</a><a href="#contribution">My contribution</a></nav>
+          <div class="case-layout"><nav class="case-nav" aria-label="In this project"><p>In this project</p><a href="#question">Heritage color patterns</a><a href="#workflow">Color extraction and networks</a><a href="#output">Public perception</a><a href="#design-practice">Design applications</a><a href="#contribution">My contribution</a></nav>
           <div class="case-body"><section class="case-section" id="question">
   <h2>Heritage color patterns</h2>
   <p>Digital representations of the Beijing Central Axis encompass urban views, buildings, performance and craft. I examined how to extract comparable palettes from these sources, quantify which colors recur together, and relate the resulting patterns to the colors people identify with the heritage.</p>
@@ -43,33 +43,32 @@
   <p>I built the Python pipeline for image screening, preprocessing, palette extraction and network analysis. The dataset retained <strong>2,375 images across 71 search entries</strong>, covering spatial overviews, architectural heritage, performing arts and folk culture, and traditional craftsmanship.</p>
   <p>Two stages of K-means clustering in CIELAB first identified representative colors for individual analytical units and then characteristic colors for each category. I modeled category colors as nodes and their recurring co-occurrences as edges. Node size indicates color proportion, and edge thickness indicates how often a pair occurred together.</p>
   <figure class="research-figure"><button class="zoom" type="button" aria-label="Enlarge the computational workflow"><img src="../assets/color-workflow.webp" alt="Workflow from dataset construction and image preprocessing to color extraction and co-occurrence analysis." loading="lazy" width="1500" height="750"></button><figcaption>Image screening, color extraction and network modeling pipeline.</figcaption></figure>
+  <div class="case-subsection">
+    <h3>Patterns across heritage categories</h3>
+    <p>Spatial overviews showed the sparsest network of stable color pairs, with grays, browns and vegetation tones dominant. Architectural imagery had a stone, gray and brown base whose colors frequently co-occurred with red and orange accents. Performing arts and folk culture produced the densest stable network. Craft imagery showed a smaller set of recurring combinations centered on material colors and warm accents.</p>
+    <figure class="research-figure figure-compact">
+      <button class="zoom" type="button" data-full="../assets/color-category-summary-large.webp" aria-label="Enlarge the color analysis summary"><img src="../assets/color-category-summary.webp" alt="Four-column summary of palettes, co-occurrence networks and CIELAB values for aerial imagery, architectural heritage, performing arts and folk culture, and traditional craftsmanship." loading="lazy" decoding="async" width="1240" height="548"></button>
+      <figcaption>First- and second-stage clustering, co-occurrence networks and color values for the four categories.</figcaption>
+    </figure>
+  </div>
 </section>
 
 <section class="case-section" id="output">
-  <h2>Color and public perception</h2>
-  <p>Spatial overviews showed the sparsest network of stable color pairs, with grays, browns and vegetation tones dominant. Architectural imagery had a stone, gray and brown base whose colors frequently co-occurred with red and orange accents. Performing arts and folk culture produced the densest stable network. Craft imagery showed a smaller set of recurring combinations centered on material colors and warm accents.</p>
-  <figure class="research-figure figure-compact">
-    <button class="zoom" type="button" data-full="../assets/color-category-summary-large.webp" aria-label="Enlarge the color analysis summary"><img src="../assets/color-category-summary.webp" alt="Four-column summary of palettes, co-occurrence networks and CIELAB values for aerial imagery, architectural heritage, performing arts and folk culture, and traditional craftsmanship." loading="lazy" decoding="async" width="1240" height="548"></button>
-    <figcaption>First- and second-stage clustering, co-occurrence networks and color values for the four categories.</figcaption>
-  </figure>
+  <h2 id="public-perception">Public perception</h2>
+  <p>We used <strong>1,153 valid survey responses</strong> to flag extracted colors that people felt did not fit their impression of the Beijing Central Axis. In follow-up group interviews, 20 graduate students explained which colors they would retain, exclude or prioritize. The qualitative analysis identified cultural associations, subjective impressions, prior experience and connections to nature as four influences on those judgments.</p>
+</section>
 
-  <div class="case-subsection" id="public-perception">
-    <h3>Which colors did the public recognize?</h3>
-    <p>We used <strong>1,153 valid survey responses</strong> to examine which extracted colors people considered representative of the Central Axis. Several colors were consistently excluded. Design-student workshops helped explain these judgments through cultural associations, subjective impressions, prior experience and associations with nature.</p>
-    <p>Image analysis establishes how frequently colors recur and combine in online imagery. The survey and interviews indicate which colors people associate with the heritage and provide context for those choices.</p>
-  </div>
+<section class="case-section" id="design-practice">
+  <h2>Design applications</h2>
+  <figure class="research-figure">
+    <button class="zoom" type="button" data-full="../assets/color-design-practice-white.png" aria-label="Enlarge examples of heritage color applications"><img src="../assets/color-design-practice-white.webp" alt="Project-team examples of how heritage palettes were used across interfaces, graphic identities, products and exhibitions." loading="lazy" decoding="async" width="1260" height="553"></button>
+    <figcaption>Examples of how the project team applied the palettes to communication and design.</figcaption>
+  </figure>
 </section>
 
 <section class="case-section" id="contribution">
   <h2>My contribution</h2>
   <p>I served as lead researcher across the project. I developed the image-processing, palette extraction and network workflow and worked on the public perception study, including the survey and qualitative analysis. The two research manuscripts are under review. <a href="../publications.html">Publication details</a>.</p>
-  <div class="case-subsection" id="design-practice">
-    <h3>Selected applications</h3>
-    <figure class="research-figure">
-      <button class="zoom" type="button" data-full="../assets/color-design-practice-white.png" aria-label="Enlarge examples of heritage color applications"><img src="../assets/color-design-practice-white.webp" alt="Project-team examples of how heritage palettes were used across interfaces, graphic identities, products and exhibitions." loading="lazy" decoding="async" width="1260" height="553"></button>
-      <figcaption>Examples of how the project team applied the palettes to communication and design.</figcaption>
-    </figure>
-  </div>
 </section>
 </div></div>
           <nav class="project-pagination" aria-label="More projects"><a href="../projects.html">All projects</a><a href="emotion.html"><span>Next project</span>Emotion–Color Associations in Human and Computational Responses</a></nav></main>
