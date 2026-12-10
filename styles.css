@@ -53,11 +53,14 @@
   .cv-section#cv-publications { break-before: page; border-top: 0; padding-top: 0; }
   .cv-heading > div > p { margin-top: 4px; }
   .cv-section h2 { font-size: 13pt; margin-bottom: 6px; }
-  .cv-entry { margin-bottom: 9px; }
+  .cv-entry { margin-bottom: 6px; }
   .cv-section .cv-date, .cv-entry .cv-role, .cv-publication-meta { font-size: 8.5pt; }
   .cv-entry p, .cv-entry ul, .cv-award p, .cv-publication-group li p { font-size: 9pt; line-height: 1.35; }
   .cv-entry p, .cv-entry ul { margin-top: 2px; }
-  .cv-entry li + li { margin-top: 1px; }
+  #research-experience .cv-entry ul { padding: 0; line-height: 1.23; }
+  #research-experience .cv-entry .cv-role { margin-top: 2px; }
+  #research-experience .cv-entry li { display: inline; }
+  #research-experience .cv-entry li + li::before { content: " "; }
   .cv-award, .cv-publication-group li { break-inside: avoid; }
   .cv-award h3, .cv-publication-group h3 { font-size: 9.5pt; break-after: avoid; }
   .cv-award + .cv-award { margin-top: 5px; }
@@ -85,7 +88,8 @@
 .case-section .figure-details .survey-figures { margin-top: 11px; }
 .research-figure .zoom { background: #fff; }
 .figure-grid .research-figure .zoom { height: auto; aspect-ratio: 2.2; }
-.case-section h2, .pub h3 { text-wrap: balance; }
+.case-section h2 { text-wrap: balance; }
+.pub h3 { max-width: none; text-wrap: wrap; }
 .page-heading > p, .case-intro > p { text-wrap: pretty; }
 .contact-email { display: inline-block; max-width: 100%; overflow-wrap: anywhere; }
 .contact-strip > a { display: inline-block; margin-top: 10px; }
@@ -93,4 +97,32 @@
 
 @media (max-width: 600px) {
   .case-intro { margin-bottom: 24px; }
+}
+
+
+.palette-strip-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+  margin: 10px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.palette-strip-grid img { display: block; width: 100%; height: auto; }
+.scent-chart { max-width: 620px; margin-inline: auto; }
+.case-section .scent-chart img { max-height: 490px; }
+.scent-results .research-figure .zoom { aspect-ratio: 1.56; }
+.research-table {
+  width: 100%;
+  margin-top: 19px;
+  border-collapse: collapse;
+  font-size: .875rem;
+  text-align: left;
+}
+.research-table caption { caption-side: bottom; padding-top: 9px; color: var(--muted); font-size: .8125rem; text-align: left; }
+.research-table th, .research-table td { vertical-align: top; padding: 8px 9px; border-bottom: 1px solid var(--line); }
+.research-table th { font-weight: 600; }
+@media (max-width: 600px) {
+  .palette-strip-grid { gap: 4px; }
+  .research-table th, .research-table td { padding: 7px 5px; }
 }

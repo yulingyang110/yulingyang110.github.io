@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light">
-  <title>Olfactory-enhanced VR for memory training | Yuling Yang</title>
-  <meta name="description" content="Designing task-relevant scent cues for a VR flower-arrangement memory task for older adults with mild cognitive impairment.">
+  <title>Olfactory Cues for Episodic Memory Training in VR | Yuling Yang</title>
+  <meta name="description" content="A master’s thesis on how context-matched scents can support object–location recall in older adults with mild cognitive impairment.">
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="../assets/fonts/libre-baskerville-0.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="../styles.css">
@@ -21,61 +21,76 @@
   </header>
   <main id="main" class="shell" tabindex="-1"><a class="back" href="../projects.html">All projects</a>
           <header class="project-heading"><p class="eyebrow">Multisensory interaction</p>
-            <h1>Olfactory-enhanced VR for memory training</h1></header>
+            <h1>Olfactory Cues for Episodic Memory Training in VR</h1></header>
           <section class="case-intro" id="overview" aria-labelledby="overview-title">
-            <h2 id="overview-title">Research overview</h2><p>Older adults with mild cognitive impairment (MCI) can have difficulty remembering new information or where objects were placed, even when everyday independence is largely preserved. To explore a practical form of memory training, I conducted needs research with 33 stakeholders and designed a seated virtual reality (VR) flower-arrangement task that uses the same flower scent during learning and recall. The task, interfaces and wearable scent module are designed. A comparison with VR alone is planned.</p>
+            <h2 id="overview-title">Research overview</h2><p>This thesis investigates whether reinstating a task-matched scent during recall can support episodic memory practice in older adults with mild cognitive impairment (MCI). I translated field research with 33 stakeholders into a VR flower-arrangement task that targets the association between an object and its location. The study design keeps the visual task fixed and varies the scent cue. The task, interfaces and detachable scent module are ready for implementation and evaluation.</p>
           </section>
           <div class="project-overview"><dl class="project-facts">
             <div><dt>Context</dt><dd>Master’s thesis</dd></div>
-            <div><dt>My role</dt><dd>Needs research, task and device design</dd></div>
+            <div><dt>My role</dt><dd>Field research, memory-task design and scent-delivery design</dd></div>
             <div><dt>Timeline</dt><dd>Dec 2025–present</dd></div>
             <div><dt>Status</dt><dd>Ongoing · design completed</dd></div></dl>
             <figure class="project-hero"><button class="zoom" type="button" aria-label="Enlarge project overview"><img src="../assets/cover-vr.webp" alt="Concept rendering of a seated older adult using the proposed VR flower-arrangement interface." width="960" height="600"></button>
               <figcaption>Design visualization; implementation and evaluation are planned.</figcaption></figure></div>
           <div class="case-layout"><nav class="case-nav" aria-label="In this project"><p>In this project</p><a href="#question">Background</a><a href="#needs">Methods</a><a href="#memory-task">Design and evaluation</a></nav>
           <div class="case-body"><section class="case-section" id="question" data-nav="Background">
-  <h2>Research background</h2>
+  <h2>From episodic memory to a testable training task</h2>
   <div class="case-rationale">
     <div>
       <h3>Why focus on MCI?</h3>
-      <p>Older adults with mild cognitive impairment may still manage daily activities independently, while finding it harder to remember a new instruction, an object’s location or the steps of an activity. I focused on this group because these everyday difficulties give the design a concrete target. The task practices remembering what belongs where in a short activity with a clear purpose.</p>
+      <p>Difficulty forming and retrieving new episodic memories is a defining feature of amnestic mild cognitive impairment. MCI due to Alzheimer’s disease can be an early symptomatic stage, before dementia. That clinical distinction motivates targeting specific memory processes. My thesis focuses on remembering objects and where they were placed, with older adults with MCI as the intended users.</p>
+      <p class="note"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3312027/">Albert et al., 2011</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9543035/">Castegnaro et al., 2022</a></p>
     </div>
     <div>
-      <h3>Why use VR?</h3>
-      <p>Flower arranging gives the memory task a goal and a spatial structure. In VR, I can control the target arrangement, the number and positions of flowers, the delay before recall and the feedback. The seated, single-controller design limits the movements and controls users need to learn.</p>
+      <h3>Why VR?</h3>
+      <p>The research question requires a task that preserves meaningful spatial relationships while allowing precise control of what users see and do at each stage. In a virtual flower-arrangement task, users study a three-dimensional arrangement and physically select and place flowers to reconstruct it. I can hold the scene, target arrangement, delay and feedback constant across conditions and record placement errors and completion time. A fixed viewpoint and seated, single-controller interaction limit the motor and navigation demands of using the headset.</p>
     </div>
     <div>
       <h3>Why add scent?</h3>
-      <p>Studies with older adults show that scents can cue memories with a strong sense of context. I use a flower scent that fits the scene when the user studies the arrangement, then bring back the same scent when they reconstruct it. The scent may help recall the context of the task, while the user still has to remember which flowers were present and where they were placed.</p>
-      <p class="note"><a href="https://link.springer.com/article/10.3758/BF03193837">Willander and Larsson, 2006</a> · <a href="https://www.nature.com/articles/s41598-025-94693-9">Sunami et al., 2025</a></p>
+      <p>Encoding specificity predicts that a cue can aid retrieval when it was part of the original encoding context. Crossmodal experiments show that a semantically matched image can facilitate odor perception, alongside activity in the hippocampus and orbitofrontal cortex. This supports pairing scent with the visual context of the task. I use those principles to pair a flower scent with the corresponding scene during encoding, withdraw it during retention, and reinstate it during reconstruction. The scent reinstates the context of the trial. The specific flowers, quantities and positions still have to be recalled.</p>
+      <p>Prior work found benefits of odor reinstatement for delayed story recall, whereas visual scene and figure memory have shown less consistent effects. The flower-placement task tests whether the same cueing principle extends to object–location recall.</p>
+      <p class="note"><a href="https://doi.org/10.1037/h0020071">Tulving and Thomson, 1973</a> · <a href="https://doi.org/10.1016/S0896-6273(03)00392-1">Gottfried and Dolan, 2003</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/35483742/">Sorokowska et al., 2022</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/33868626/">Sabiniewicz et al., 2021</a></p>
     </div>
   </div>
 </section>
+
 <section class="case-section" id="needs" data-nav="Methods">
-  <h2>Research methods</h2>
-  <p>I used questionnaires, interviews and observations with <strong>33 stakeholders</strong>, including 18 older adults with MCI, 10 family members and 5 care staff. I asked about everyday memory difficulties, activity preferences, experience with VR and familiarity with scents.</p>
-  <p>Users, families and care staff raised different priorities, including scent familiarity, wearing comfort, scent changes and cleaning. I translated these concerns into design requirements for short, supported sessions in a community setting.</p>
-  <figure class="figure-medium"><button class="zoom" type="button" aria-label="Enlarge early headset design exploration"><img src="../assets/vr-design-exploration.webp" alt="Hand-drawn headset and detachable scent-module design explorations." loading="lazy" width="1200" height="800"></button><figcaption>Early form and assembly explorations from the thesis design report.</figcaption></figure>
+  <h2>Field research and design requirements</h2>
+  <p>I combined questionnaires, interviews and observations involving <strong>18 older adults with MCI, 10 family members and 5 care staff</strong>. The inquiry covered everyday memory difficulties, activity preferences, VR acceptance and familiarity with scents.</p>
+  <p>I translated the findings into requirements for short, supported sessions in community settings. Priorities included a clear demonstration, few controls, comfort while seated, and a scent module that staff can remove, clean and refill.</p>
+  <figure class="figure-medium"><button class="zoom" type="button" aria-label="Enlarge early headset design exploration"><img src="../assets/vr-design-exploration.webp" alt="Early sketches for fitting a detachable scent-delivery module to the headset." loading="lazy" width="1200" height="800"></button><figcaption>Early studies of headset fit and access to the detachable module.</figcaption></figure>
 </section>
+
 <section class="case-section" id="memory-task" data-nav="Design and evaluation">
-  <h2>Design and planned evaluation</h2>
-  <p>Users study a target arrangement, pause, then reconstruct its flower selection, quantity and layout from memory. The design pairs rose, osmanthus or jasmine with its corresponding scene and releases the same scent during encoding and reconstruction.</p>
-  <ol class="training-flow" aria-label="Proposed training sequence"><li><h3>Observe &amp; encode</h3><p>Memorize the target arrangement.</p><span>Planned scent: on</span></li><li><h3>Retain</h3><p>Pause for a short interval.</p><span>Planned scent: off</span></li><li><h3>Reconstruct</h3><p>Recreate the arrangement from memory.</p><span>Planned scent: on</span></li><li><h3>Review</h3><p>Compare the work and receive feedback.</p><span>Planned scent: off</span></li></ol>
-  <div class="figure-grid three"><figure><button class="zoom" type="button" aria-label="Enlarge encoding interface"><img src="../assets/vr-encode.webp" alt="Designed VR interface showing the target flower arrangement for memory encoding." loading="lazy" width="800" height="500"></button><figcaption>Observe the target arrangement</figcaption></figure><figure><button class="zoom" type="button" aria-label="Enlarge reconstruction interface"><img src="../assets/vr-recall.webp" alt="Designed flower-reconstruction interface with flower selection and placement guidance." loading="lazy" width="800" height="500"></button><figcaption>Reconstruct from memory</figcaption></figure><figure><button class="zoom" type="button" aria-label="Enlarge feedback interface"><img src="../assets/vr-feedback.webp" alt="Designed comparison screen showing target and reconstructed arrangements side by side." loading="lazy" width="800" height="500"></button><figcaption>Review the result</figcaption></figure></div>
-  <p class="note">High-fidelity interface designs for the proposed interaction.</p>
+  <h2>Task design and planned evaluation</h2>
+  <p>Each trial asks the user to remember a target arrangement and reconstruct it after a short delay. The three scene themes pair rose, osmanthus and jasmine imagery with a matching scent. Performance is assessed through the flower selection, quantities and positions in the reconstruction.</p>
+  <ol class="training-flow" aria-label="Proposed training sequence">
+    <li><h3>Observe and encode</h3><p>Study the target arrangement.</p><span>Planned scent on</span></li>
+    <li><h3>Retain</h3><p>Hold the arrangement in memory.</p><span>Planned scent off</span></li>
+    <li><h3>Reconstruct</h3><p>Select and place the remembered flowers.</p><span>Planned scent on</span></li>
+    <li><h3>Review</h3><p>Compare the reconstruction with the target.</p><span>Planned scent off</span></li>
+  </ol>
+  <figure class="research-figure">
+    <button class="zoom" type="button" data-full="../assets/vr-interface-sequence-large.webp" aria-label="Enlarge the high-fidelity interface sequence"><img src="../assets/vr-interface-sequence.webp" alt="High-fidelity VR interface storyboard from the training start screen through the demonstration, reconstruction, feedback and activity record." loading="lazy" width="1280" height="747"></button>
+    <figcaption>Interface sequence covering demonstration, reconstruction, feedback and the user’s activity record.</figcaption>
+  </figure>
+
   <div class="case-subsection" id="wearable">
-    <h3>Wearable scent module</h3>
-    <p>I designed a magnetically detachable module with three replaceable scent cartridges, dedicated micropumps and a near-nose outlet. The concept separates scent channels and allows the module to be removed for maintenance.</p>
-    <div class="figure-grid"><figure><button class="zoom" type="button" aria-label="Enlarge headset and detachable module design"><img src="../assets/vr-detachable.webp" alt="Design rendering showing the VR headset with its scent module detached below it." loading="lazy" width="1000" height="700"></button><figcaption>Headset and detachable module concept</figcaption></figure><figure><button class="zoom" type="button" aria-label="Enlarge module component layout"><img src="../assets/vr-module.webp" alt="Exploded concept view of the battery, control board, three micropumps and replaceable scent cartridges." loading="lazy" width="900" height="900"></button><figcaption>Proposed component layout</figcaption></figure></div>
-    <figure class="figure-medium"><button class="zoom" type="button" aria-label="Enlarge three-channel airflow concept"><img src="../assets/vr-airflow.webp" alt="Design diagram showing three independent scent channels directed toward the near-nose outlet." loading="lazy" width="1000" height="700"></button><figcaption>Three-channel airflow concept from the thesis report. Delivery control and wearable comfort require prototype testing.</figcaption></figure>
+    <h3>Delivering the cue at the intended stage</h3>
+    <p>I designed a magnetically detachable module with three replaceable cartridges, independent micropumps and a near-nose outlet. Separate channels make it possible to select a single scent for each scene. Bench tests will characterize onset and clearance before the delivery timing is integrated with the training task.</p>
+    <div class="figure-grid">
+      <figure><button class="zoom" type="button" aria-label="Enlarge headset and detachable module"><img src="../assets/vr-detachable.webp" alt="VR headset and detachable scent module." loading="lazy" width="1000" height="700"></button><figcaption>Headset and detachable module.</figcaption></figure>
+      <figure><button class="zoom" type="button" aria-label="Enlarge the labeled component layout"><img src="../assets/vr-module-components.webp" alt="Exploded scent-module rendering with English labels for the control board, battery, replaceable cartridges, aluminum plate and bottom cover." loading="lazy" width="980" height="876"></button><figcaption>Internal layout of the scent-delivery module.</figcaption></figure>
+    </div>
   </div>
+
   <div class="case-subsection" id="progress">
-    <h3>Planned evaluation</h3>
-    <p>After Unity implementation and pilot testing, I plan to compare the same VR task with and without scent. Task accuracy and completion time will assess recall in the activity. Usability, workload, comfort and perceived scent appropriateness will help assess whether the added cue fits the experience.</p>
+    <h3>Testing the effect of scent</h3>
+    <p>The planned comparison keeps the visual task, audio, airflow and intervals the same across the matched-scent and unscented conditions, and balances the order of the conditions. The primary outcome is the percentage of target flower–location pairs reproduced correctly on the first attempt. Completion time, prompts, workload and usability provide secondary measures. The task and device designs are complete and ready for prototyping.</p>
   </div>
 </section>
 </div></div>
-          <nav class="project-pagination" aria-label="More projects"><a href="../projects.html">All projects</a><a href="scent.html"><span>Next project</span>PlayScent: Exploring olfactory texture</a></nav></main>
+          <nav class="project-pagination" aria-label="More projects"><a href="../projects.html">All projects</a><a href="scent.html"><span>Next project</span>PlayScent: Exploring Olfactory Texture</a></nav></main>
   <footer class="site-footer">
     <div><p>© 2026 Yuling Yang</p><a href="../contact.html">Contact</a></div>
   </footer>

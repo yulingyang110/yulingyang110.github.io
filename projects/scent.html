@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light">
-  <title>PlayScent: Exploring olfactory texture | Yuling Yang</title>
-  <meta name="description" content="A mixed-methods study of how four scent-delivery mechanisms shape the sensory qualities people perceive.">
+  <title>PlayScent: Exploring Olfactory Texture | Yuling Yang</title>
+  <meta name="description" content="A mixed-methods investigation of how delivery mechanisms influence perceived scent qualities across 23 conditions.">
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="../assets/fonts/libre-baskerville-0.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="../styles.css">
@@ -21,9 +21,9 @@
   </header>
   <main id="main" class="shell" tabindex="-1"><a class="back" href="../projects.html">All projects</a>
           <header class="project-heading"><p class="eyebrow">Olfactory interaction</p>
-            <h1>PlayScent: Exploring olfactory texture</h1></header>
+            <h1>PlayScent: Exploring Olfactory Texture</h1></header>
           <section class="case-intro" id="overview" aria-labelledby="overview-title">
-            <h2 id="overview-title">Research overview</h2><p>Olfactory interfaces can deliver the same scent in different ways, but those ways may feel different to the user. Our team compared four delivery methods across 23 conditions with 30 participants, combining sensor measurements, ratings and interviews. The study mapped qualities such as warmth, wetness and diffusion, giving designers a vocabulary for choosing how to deliver a scent.</p>
+            <h2 id="overview-title">Research overview</h2><p>How does a delivery mechanism change the perceived qualities of a fragrance? We compared atomization, air pumping, heating and fan delivery using two scents, a shared apparatus and 30 participants. Combining sensory ratings, physical measurements and interviews produced a preliminary perceptual map and a vocabulary for qualities such as warmth, heaviness and diffusion.</p>
           </section>
           <div class="project-overview"><dl class="project-facts">
             <div><dt>Context</dt><dd>ACM DIS 2026</dd></div>
@@ -34,28 +34,61 @@
               <figcaption>Lee et al., DIS 2026. CC BY 4.0.</figcaption></figure></div>
           <div class="case-layout"><nav class="case-nav" aria-label="In this project"><p>In this project</p><a href="#question">Background</a><a href="#approach">Methods</a><a href="#findings">Results</a></nav>
           <div class="case-body"><section class="case-section" id="question" data-nav="Background">
-  <h2>Research background</h2>
-  <p>When two olfactory interfaces present the same fragrance, they can produce different sensations through changes in temperature, moisture or airflow. We studied <em>olfactory texture</em>, the perceived qualities associated with how a scent is delivered, to give designers a way to describe those differences.</p>
+  <h2>How a delivery mechanism changes a scent experience</h2>
+  <p>Olfactory interfaces vary in how they carry a fragrance to the user. The carrier can contribute warmth, airflow and moisture even when the fragrance identity stays the same. We use <em>olfactory texture</em> to describe the perceived qualities that arise from the scent and its mode of delivery.</p>
 </section>
+
 <section class="case-section" id="approach" data-nav="Methods">
   <h2>Research methods</h2>
-  <p>The team-built PlayScent apparatus brought atomization, air pumping, heating and fan-driven delivery into a shared single-outlet setup.</p>
-  <p>A mixed-methods study with <strong>30 participants and 23 delivery conditions</strong> combined physical sensor measurements, perceptual ratings and participants’ descriptions. The aim was an initial vocabulary and perceptual mapping of olfactory texture.</p>
-  <figure><button class="zoom" type="button" aria-label="Enlarge PlayScent study framework"><img src="../assets/scent-framework.webp" alt="Published framework connecting scent-delivery methods, physical parameters and perceptual evaluation." loading="lazy" width="1400" height="700"></button><figcaption>Study framework. Lee et al., DIS 2026. CC BY 4.0.</figcaption></figure>
+  <h3>Apparatus and experimental conditions</h3>
+  <p>The team built a shared-outlet apparatus that could deliver scent by atomization, air pumping, heating or fan airflow. The study compared <strong>23 conditions</strong>, including each mechanism at three levels and selected combinations. Fifteen participants evaluated lemongrass and fifteen evaluated agarwood. A separate 12-person triangle test checked whether participants could distinguish the liquid and solid source preparations before the main study.</p>
+  <p>A Latin square determined trial order. Participants wore blindfolds and earplugs during 10-second presentations, followed by ratings and brief open-ended descriptions. The system cleared residual scent between trials, with a rest interval before the next exposure. Participants discussed the full set of experiences in a longer interview at the end.</p>
+
+  <div class="case-subsection">
+    <h3>Three sources of evidence</h3>
+    <p>We recorded temperature, humidity and airflow, and collected ratings of intensity, pleasantness, arousal and eight bipolar sensory descriptors. Principal component analysis mapped the descriptor ratings. Multiple regression examined links between physical output and ratings. Post-trial descriptions informed a sensory vocabulary, and thematic analysis of longer interviews identified six recurring themes.</p>
+    <figure class="research-figure"><button class="zoom" type="button" aria-label="Enlarge PlayScent analysis pipeline"><img src="../assets/scent-framework.webp" alt="Analysis pipeline linking sensor measurements, perceptual ratings and interviews to a perceptual map, a sensory vocabulary and six themes." loading="lazy" width="1600" height="863"></button><figcaption>Analysis of physical, perceptual and interview data. Lee et al., DIS 2026, Fig. 5. CC BY 4.0.</figcaption></figure>
+  </div>
 </section>
+
 <section class="case-section" id="findings" data-nav="Results">
-  <h2>Results and design implications</h2>
-  <p>Within the tested conditions, heating tended to feel warmer and denser, atomization cooler and wetter, and fan-based delivery lighter and more diffuse.</p>
-  <figure class="figure-medium"><button class="zoom" type="button" aria-label="Enlarge olfactory perceptual mapping"><img src="../assets/scent-map.webp" alt="Published perceptual map relating the tested scent-delivery methods to sensory descriptions." loading="lazy" width="1000" height="800"></button><figcaption>Initial perceptual mapping. Lee et al., DIS 2026, Fig. 6. CC BY 4.0.</figcaption></figure>
-  <p>The findings give interface designers a starting point for matching delivery methods to the intended sensory qualities. The mapping reflects the scents and conditions tested with PlayScent.</p>
+  <h2>What varied across delivery methods</h2>
+  <h3>Perceptual texture</h3>
+  <p>The first two components explained <strong>61.26% of the variance</strong> in the semantic ratings. The first reflected differences in warmth, heaviness and freshness. The second was more closely associated with perceived activity and diffusion. Heater conditions tended toward warmer, heavier ratings. Atomization tended toward cooler, wetter impressions, while fan delivery appeared nearer the light and diffuse descriptors. Air-pump conditions were more dispersed along the activity dimension.</p>
+  <figure class="research-figure scent-chart"><button class="zoom" type="button" aria-label="Enlarge the olfactory perceptual map"><img src="../assets/scent-map.webp" alt="Principal component map of delivery conditions for lemongrass and agarwood, labeled with eight sensory descriptor pairs." loading="lazy" width="1000" height="800"></button><figcaption>Preliminary perceptual map. Lee et al., DIS 2026, Fig. 6. CC BY 4.0.</figcaption></figure>
+
+  <div class="case-subsection">
+    <h3>Physical output, intensity and affect</h3>
+    <p>Higher measured temperature was associated with warmer ratings, and higher humidity with heavier and wetter ratings. The regression models explained a modest share of rating variation. In the intensity ratings, the atomizer and air pump showed steeper increases across device levels than the fan and heater. Pleasantness and arousal did not differ significantly between delivery methods for either scent.</p>
+    <div class="figure-grid scent-results">
+      <figure class="research-figure"><button class="zoom" type="button" aria-label="Enlarge the perceived intensity chart"><img src="../assets/scent-intensity.webp" alt="Line chart of perceived intensity at three device levels for atomizer, air pump, heater and fan." loading="lazy" width="721" height="475"></button><figcaption>Intensity across device levels. Lee et al., DIS 2026, Fig. 7. CC BY 4.0.</figcaption></figure>
+      <figure class="research-figure"><button class="zoom" type="button" aria-label="Enlarge the pleasantness and arousal charts"><img src="../assets/scent-affect.webp" alt="Two bar charts of pleasantness and arousal by delivery method for lemongrass and agarwood." loading="lazy" width="782" height="302"></button><figcaption>Pleasantness and arousal by scent and method. Lee et al., DIS 2026, Fig. 8. CC BY 4.0.</figcaption></figure>
+    </div>
+  </div>
+
+  <div class="case-subsection">
+    <h3>Language for olfactory texture</h3>
+    <p>Open-ended descriptions captured sensations and associations beyond the rating scales. For example, participants described lemongrass delivered by air pump as sharp and astringent, while the atomizer prompted descriptions of gentleness and associations with humid air. Four expert interviews explored how the map and vocabulary could inform decisions about scent delivery in interactive experiences.</p>
+    <table class="research-table">
+      <caption>Examples from the preliminary perception vocabulary. Adapted from Lee et al., DIS 2026, Table 2. CC BY 4.0.</caption>
+      <thead><tr><th scope="col">Scent</th><th scope="col">Method</th><th scope="col">Selected descriptions and associations</th></tr></thead>
+      <tbody>
+        <tr><td>Lemongrass</td><td>Atomizer</td><td>Gentle, humidifier, botanical garden</td></tr>
+        <tr><td>Lemongrass</td><td>Air pump</td><td>Sharp, astringent, lemon, river breeze</td></tr>
+        <tr><td>Agarwood</td><td>Fan</td><td>Floral fragrance, morning fog, autumn</td></tr>
+        <tr><td>Agarwood</td><td>Heater</td><td>Spicy, wood, incense, temple</td></tr>
+      </tbody>
+    </table>
+  </div>
 </section>
+
 <section class="case-section" id="contribution">
-  <h2>Contribution and publication</h2>
-  <p>I proposed a two-stage interview approach and contributed to the sensory vocabulary, study design, testing, analysis and writing as a research intern and fourth author.</p>
-  <p id="publication"><a href="https://doi.org/10.1145/3800645.3812963">Read the PlayScent paper at ACM DIS 2026</a>.</p>
+  <h2>My contribution</h2>
+  <p>I proposed the two-stage interview approach and contributed to the sensory vocabulary, study design, participant testing, analysis and writing.</p>
+  <p id="publication"><a href="https://doi.org/10.1145/3800645.3812963">Read the PlayScent paper and supplementary materials</a>.</p>
 </section>
 </div></div>
-          <nav class="project-pagination" aria-label="More projects"><a href="../projects.html">All projects</a><a href="hud.html"><span>Next project</span>Visual attention in AR-HUD takeover warnings</a></nav></main>
+          <nav class="project-pagination" aria-label="More projects"><a href="../projects.html">All projects</a><a href="hud.html"><span>Next project</span>Driver Responses and Experience with AR-HUD Takeover Warnings</a></nav></main>
   <footer class="site-footer">
     <div><p>© 2026 Yuling Yang</p><a href="../contact.html">Contact</a></div>
   </footer>
