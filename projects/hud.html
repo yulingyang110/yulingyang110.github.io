@@ -23,7 +23,7 @@
           <header class="project-heading"><p class="eyebrow">Human factors</p>
             <h1>Driver Responses and Experience with AR-HUD Takeover Warnings</h1></header>
           <section class="case-intro" id="overview" aria-labelledby="overview-title">
-            <h2 id="overview-title">Research overview</h2><p>Effective takeover warnings must support a timely response and a clear visual interaction. I led an experiment with 39 licensed drivers to examine how 27 warning configurations affected keypress response time, eye-tracked attention, perceived warning effectiveness and visual interaction experience. Larger symbols were associated with faster responses, while ratings peaked at the middle size in the main-effects estimates. A Pareto analysis compared the trade-offs and identified candidates for follow-up.</p>
+            <h2 id="overview-title">Research overview</h2><p>Effective takeover warnings must support a timely response and a clear visual interaction. I led an experiment with 39 licensed drivers to compare 27 warning configurations using keypress response time, eye-tracked attention, perceived warning effectiveness and visual interaction experience. The visual parameters showed different patterns across these measures, and the subjective ratings depended on how symbol size and opacity were combined. A Pareto analysis identified two tested configurations and two model-predicted candidates for balancing warning efficacy and visual interaction experience.</p>
           </section>
           <div class="project-overview"><dl class="project-facts">
             <div><dt>Context</dt><dd>Human factors experiment</dd></div>
@@ -32,9 +32,9 @@
             <div><dt>Status</dt><dd>Research manuscript</dd></div></dl>
             <figure class="project-hero"><button class="zoom" type="button" aria-label="Enlarge project overview"><img src="../assets/cover-hud.webp" alt="Schematic of the video-based AR-HUD experiment with eye-tracking glasses and a keypress response." width="960" height="600"></button>
               <figcaption>Experimental setup and participant procedure.</figcaption></figure></div>
-          <div class="case-layout"><nav class="case-nav" aria-label="In this project"><p>In this project</p><a href="#question">Background</a><a href="#study">Methods</a><a href="#analysis">Results</a></nav>
-          <div class="case-body"><section class="case-section" id="question" data-nav="Background">
-  <h2>Evaluating takeover warnings on two fronts</h2>
+          <div class="case-layout"><nav class="case-nav" aria-label="In this project"><p>In this project</p><a href="#question">Takeover warning design</a><a href="#study">Experiment and measures</a><a href="#analysis">Responses and experience</a><a href="#scope">My contribution</a></nav>
+          <div class="case-body"><section class="case-section" id="question">
+  <h2>Takeover warning design</h2>
   <p>Takeover warnings need to be noticed and acted on quickly. Their appearance also influences whether drivers perceive the warnings as effective and how they experience the visual interaction. I investigated whether the same visual parameters support both aims across different warning configurations.</p>
   <figure class="research-figure">
     <button class="zoom" type="button" data-full="../assets/hud-research-framework-large.webp" aria-label="Enlarge the AR-HUD research framework"><img src="../assets/hud-research-framework.webp" alt="Study framework connecting the warning design, experiment, measurements, statistical models and candidate selection." loading="lazy" decoding="async" width="1450" height="647"></button>
@@ -42,21 +42,21 @@
   </figure>
 </section>
 
-<section class="case-section" id="study" data-nav="Methods">
-  <h2>Experimental design and measures</h2>
+<section class="case-section" id="study">
+  <h2>Experiment and measures</h2>
   <p>I led a <strong>39-participant experiment</strong> comparing 27 augmented reality head-up display (AR-HUD) configurations. The stimuli varied hue, saturation, brightness, opacity and symbol area in simulated driving scenarios. Participants each encountered 18 configurations in an incomplete-block design and pressed the space bar when the warning appeared.</p>
   <p>Keypress response time measured behavior, and eye tracking measured time to first fixation. Participants also rated warning effectiveness and visual interaction experience. Mixed-effects models estimated parameter associations across these outcomes while accounting for participant and scenario differences.</p>
   <div class="case-subsection" id="stimuli">
-    <figure class="hud-figure">
+    <figure class="hud-figure figure-compact">
       <button class="zoom" type="button" data-full="../assets/hud-area-examples-large.webp" aria-label="Enlarge warning configuration examples"><img src="../assets/hud-area-examples.webp" alt="Three simulated driving frames and enlarged views illustrating warning symbols at 3, 6 and 12 percent of the display region." loading="lazy" decoding="async" width="1280" height="608"></button>
       <figcaption>Three tested configurations at a common opacity, illustrating symbol areas of 3%, 6% and 12% of the warning region.</figcaption>
     </figure>
   </div>
 </section>
 
-<section class="case-section" id="analysis" data-nav="Results">
-  <h2>Response speed and reported experience diverged</h2>
-  <p>Larger symbols were associated with faster keypresses. Across the four parameters modeled, symbol area had the largest estimated between-level difference in response time. Both subjective ratings peaked at the middle symbol size in the main-effects estimates. No tested main effect reached statistical significance for time to first fixation.</p>
+<section class="case-section" id="analysis">
+  <h2>Responses and experience</h2>
+  <p>Response time varied most across symbol areas, while participants’ ratings depended on the combination of area and opacity. None of the modeled parameters showed a statistically significant main effect on time to first fixation. These patterns guided the joint assessment of warning efficacy and visual interaction experience.</p>
   <figure class="hud-figure">
     <button class="zoom" type="button" data-full="../assets/hud-main-effects-large.webp" aria-label="Enlarge the main-effects results"><img src="../assets/hud-main-effects.webp" alt="Three plots of model-adjusted response time, warning effectiveness ratings and visual interaction experience across parameter levels." loading="lazy" decoding="async" width="1440" height="455"></button>
     <figcaption>Model-adjusted means for response time (RT), perceived warning effectiveness (Y1) and visual interaction experience (Y2). S, B, O and A denote saturation, brightness, opacity and symbol area.</figcaption>
@@ -64,10 +64,6 @@
   <div class="case-subsection">
     <h3>Opacity changed how symbol size was rated</h3>
     <p>The exploratory opacity-by-area interaction remained significant after correction for both subjective measures. At low opacity, the middle symbol size had the highest predicted ratings. At medium and high opacity, the largest size led on both measures.</p>
-    <figure class="hud-figure">
-      <button class="zoom" type="button" data-full="../assets/hud-opacity-area-large.webp" aria-label="Enlarge the opacity-by-area interaction"><img src="../assets/hud-opacity-area.webp" alt="Predicted warning effectiveness and visual interaction ratings at three symbol sizes and three opacity levels." loading="lazy" decoding="async" width="1320" height="446"></button>
-      <figcaption>Estimated interaction between opacity and symbol area for the two subjective outcomes.</figcaption>
-    </figure>
   </div>
   <div class="case-subsection" id="candidates">
     <h3>Identifying candidates across competing objectives</h3>
